@@ -1,7 +1,8 @@
-import { svelte } from '@sveltejs/vite-plugin-svelte'
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vite';
+import { svelte } from '@sveltejs/vite-plugin-svelte';
 
-// https://vite.dev/config/
+// base './' : les chemins sont relatifs, donc ça marche quel que soit le nom du repo GitHub
 export default defineConfig({
+  base: './',
   plugins: [svelte()],
-})
+});

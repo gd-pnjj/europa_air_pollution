@@ -22,3 +22,14 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Scripts generated
+data-src/
+tmp/
+cache/
+
+# Python
+.venv
+
+# env files
+.env
